@@ -3,7 +3,7 @@ Name: bth-ml-traceability
 Version: 0.1.0
 Summary: Empirical Software Engineering pipeline for reproducible ML data labeling
 Author: Tarcísio Franco Jaime
-Requires-Python: >=3.10
+Requires-Python: >=3.9
 Requires-Dist: pandas>=2.0.0
 Requires-Dist: scikit-learn>=1.2.0
 Requires-Dist: numpy>=1.24.0

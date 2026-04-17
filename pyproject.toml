@@ -3,7 +3,7 @@ name = "bth-ml-traceability"
 version = "0.1.0"
 description = "Empirical Software Engineering pipeline for reproducible ML data labeling"
 authors = [{name = "Tarcísio Franco Jaime"}]
-requires-python = ">=3.10"
+requires-python = ">=3.9"
 dependencies = [
     "pandas>=2.0.0",
     "scikit-learn>=1.2.0",
