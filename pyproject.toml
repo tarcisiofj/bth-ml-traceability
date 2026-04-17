@@ -1,0 +1,25 @@
+[project]
+name = "bth-ml-traceability"
+version = "0.1.0"
+description = "Empirical Software Engineering pipeline for reproducible ML data labeling"
+authors = [{name = "Tarcísio Franco Jaime"}]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0.0",
+    "scikit-learn>=1.2.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "flake8>=6.0.0",
+    "black>=23.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.black]
+line-length = 88
